@@ -10,8 +10,8 @@ import (
 func Module() fx.Option {
 	return fx.Module("repository",
 		fx.Provide(
-			cache.NewMemCache,
-			postgres.NewRepository,
+			cache.NewRedisCache,    
+			postgres.NewRepository, 
 		),
 	)
 }
